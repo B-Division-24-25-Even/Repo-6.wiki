@@ -1,5 +1,4 @@
-# Component List for Bot Project
-
+# Component List for Plucking Bot
 | Sl. No. | Part Name / Drawing                                   | Person Responsible         | Name of the Material     | Specification        | Qty             | Fabrication Process if Needed |
 |---------|--------------------------------------------------------|-----------------------------|---------------------------|-----------------------|------------------|-------------------------------|
 | 1       | ESP32 Board, Servo motors, Gripper, Tower M90 servo motor and DC motor | Abhinav                     | Electronic components     | DC motor of 60 rpm   | 1, 3, 1 and 2     | None                          |
