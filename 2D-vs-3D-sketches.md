@@ -34,6 +34,7 @@
 ![WhatsApp Image 2025-05-29 at 10 38 27_105238fc](https://github.com/user-attachments/assets/021d36ae-4c28-49e6-8062-f3613ba0a4b5)
 # hollow cylindrical sleeve
 ![WhatsApp Image 2025-05-29 at 10 50 45_017a6e20](https://github.com/user-attachments/assets/41b88a3a-4d4e-4d92-ab8e-92f987ba296c)
-
+# Final Model
+![WhatsApp Image 2025-06-12 at 20 37 33_88545166](https://github.com/user-attachments/assets/0cf3efc7-6bfd-4bec-bc39-38c6925a1860)
 
 
