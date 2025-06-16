@@ -29,11 +29,4 @@
 | Supporting bars  | 89.56637      | 0.098691157    | 39.24                  | 3.872641013                 |
 | Gripper          | 14.473804     | 0.018092255    | 54                     | 0.97698177                  |
 
-### MOTOR AND ADAPTOR SELECTION
-
-| Actuator              | Torque [Kg·cm] | RPM | Current | Adaptor |
-|-----------------------|----------------|-----|---------|---------|
-| DC motor              | 2.72           | 60  | 2mA     | 12V     |
-| Servo                 | 1.8            | 250 | 1mA     | 5V      |
-| Tower Pro M-90 Servo  | 13             | 300 | 500mA   | 5V      |
 
