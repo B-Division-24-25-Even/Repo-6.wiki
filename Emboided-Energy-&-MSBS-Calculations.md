@@ -18,6 +18,9 @@
 | Base             | 550.1704      | 0.6492         | 117                 | 75.9564                   |
 | Supporting bars  | 89.56637      | 0.098691157    | 117                  | 11.54686                 |
 | Gripper          | 14.473804     | 0.018092255    | 54                     | 0.97698177                  |
+
+
+
 ![helloji](https://github.com/user-attachments/assets/63f5ee6f-51f5-4072-9309-d22ba3769d11)
 
 
