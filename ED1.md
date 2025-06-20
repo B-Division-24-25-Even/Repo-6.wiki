@@ -69,9 +69,7 @@ This project outlines the key features, constraints, and goals of an autonomous 
 ---
 
 ###  **Problem Definition Version 3**
-> The plucking bot needs to be **affordable**, **user-friendly**, and **durable** enough to withstand different weather conditions so it can operate smoothly in various environments.  
-> It should work **autonomously**, provide **real-time monitoring**, and connect to a **mobile app for easy control**.  
-> The bot must be able to **identify**, **navigate**, and **pluck** targets efficiently while being gentle on plants to **prevent damage**.  
-> However, there are some limitations—it will have a **battery life of 3–4 hours**, **weigh up to 4 kgs**, and may not function perfectly in **extreme weather conditions**. Additionally, it should be **low-maintenance** to reduce the need for frequent repairs.
+The  automatic and web-controlled plucking bot facilitates  cost effective, user-friendly, and durable characteristics to operate smoothly on various terrains. The bot should have a battery life of 3-4 hours, weigh less than 2 kg. The bot must be able to identify, navigate, and pluck targets efficiently to minimize the damage.  The bot should have low-maintenance to reduce the need for frequent repairs.
+
 
 ---
